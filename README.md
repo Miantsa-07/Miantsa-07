@@ -1,4 +1,4 @@
-# HI, I'M MIANTSASOA
+# 𝒽𝒾, 𝒾'𝓂 𝓂𝒾𝒶𝓃𝓉𝓈𝒶𝓈𝑜𝒶 🦢
  
 - 🎓 Computer science student at MCCI Business School
 
